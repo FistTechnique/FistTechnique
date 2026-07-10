@@ -27,3 +27,7 @@
 <p align="center">
   <a href="https://www.discord.com/users/420044595401850900"><img src="https://github.com/ziadOUA/m3-Markdown-Badges/blob/master/badges/Discord/discord3.svg"></a>
 </p>
+
+<p align="center">
+  <i><b>What? You were expecting Danny Rand?</b></i>
+</p>

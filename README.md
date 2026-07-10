@@ -25,5 +25,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=80&pause=1000&color=36F78A&center=true&vCenter=true&width=1087&height=120&lines=Contact)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://www.discord.com/@user/420044595401850900"><img src="https://github.com/ziadOUA/m3-Markdown-Badges/blob/master/badges/Discord/discord3.svg"></a>
+  <a href="https://www.discord.com/users/420044595401850900"><img src="https://github.com/ziadOUA/m3-Markdown-Badges/blob/master/badges/Discord/discord3.svg"></a>
 </p>
